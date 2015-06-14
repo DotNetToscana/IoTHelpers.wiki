@@ -39,6 +39,8 @@ And, on the breadboard connect RED pin to GPIO18, GREEN pin to GPIO23 and BLUE p
 
 ![](https://marcominerva.blob.core.windows.net/photos/MulticolorLed_Breadboard.png)
 
+The Multicolor Led is based on the the [[SwitchGpioModule|The SwitchGpioModule class]] class.
+
 ## Software setup
 
 Let's create a new blank Universal Windows Application with Visual Studio 2015 RC and add a reference to the **Windows 10 IoT Extension SDK**:
