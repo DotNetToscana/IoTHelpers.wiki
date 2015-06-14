@@ -65,7 +65,7 @@ The library provides an high-level way to interact with modules. For example, to
 
 `led.Red = true;`
 
-Similarly, the **PushButton** class exposes a **Click** event that is raised when the user press the button. So, to alternately turn on or off the red led, we need to add the following line of code before the initialization of the **PushButton**:
+Similarly, the **PushButton** class exposes a **Click** event that is raised when the user press the button. So, to alternately turn on or off the red led, we need to add the following line of code after the initialization of the **PushButton**:
 
 `button.Click += (s, e) => led.Red = !led.Red;`
 
