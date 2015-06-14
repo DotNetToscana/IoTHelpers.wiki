@@ -1,0 +1,1 @@
+In this example, we'll see how to connect a push button to the Raspberry Pi 2 and use it to turn on a led.
