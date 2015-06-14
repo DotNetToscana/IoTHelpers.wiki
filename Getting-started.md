@@ -4,15 +4,30 @@ The Push Button module from the [SunFounder 37 modules Sensor Kit](http://www.am
 
 ![](https://marcominerva.blob.core.windows.net/photos/PushButton.png)
 
-| Module   | Breadboard |
-|----------|------------|
-| GND      | GND        |
-| +5V      | 3.3V       |
-| Signal   | GPIO       |
+| Module   | Raspberry Pi |
+|----------|--------------|
+| GND      | GND          |
+| +5V      | 3.3V         |
+| Signal   | GPIO         |
 
 First of all, connect three jumper wires (male to female) to the module:
 
 ![](https://marcominerva.blob.core.windows.net/photos/PushButton_Connection.png)
 
-Then, connect the corresponding pins on the breadboard (in particular, note that the yellow wire (signal) is connected to the GPIO 27:
+Then, connect the corresponding pins on the breadboard (in particular, note that the yellow wire (signal) is connected to the GPIO 27 of the Rapsberry Pi 2:
+
+![](https://marcominerva.blob.core.windows.net/photos/PushButton_Breadboard.png)
+
+Then, take the Multicolor LED:
+
+![](https://marcominerva.blob.core.windows.net/photos/MulticolorLed.png)
+
+| Module   | Raspberry Pi |
+|----------|--------------|
+| GND      | GND          |
+| RED      | GPIO         |
+| GREEN    | GPIO         |
+| BLU      | GPIO         |
+
+So, the connections to the module should be like the following:
 
