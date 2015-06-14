@@ -31,3 +31,4 @@ Then, take the Multicolor LED:
 
 So, the connections to the module should be like the following:
 
+
