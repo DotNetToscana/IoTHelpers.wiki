@@ -7,4 +7,4 @@ Currently, the **IoTHelpers** library supports the following modules:
 * Push Button
 * Relay
 
-In addition, the Switch 
+In addition, the [SwitchGpioModule|The SwitchGpioModule] class provides
