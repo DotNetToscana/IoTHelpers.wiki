@@ -39,7 +39,7 @@ And, on the breadboard connect RED pin to GPIO18, GREEN pin to GPIO23 and BLUE p
 
 ![](https://marcominerva.blob.core.windows.net/photos/MulticolorLed_Breadboard.png)
 
-The Multicolor Led is based on the the [[SwitchGpioModule|The SwitchGpioModule class]] class.
+The Multicolor Led is based on the [[SwitchGpioModule|The SwitchGpioModule class]] class.
 
 ## Software setup
 
