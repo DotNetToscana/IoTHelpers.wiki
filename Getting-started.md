@@ -2,4 +2,17 @@ In this example, we'll see how to connect a push button to the Raspberry Pi 2 an
 
 The Push Button module from the [SunFounder 37 modules Sensor Kit](http://www.amazon.it/gp/product/B00P66XRNK?psc=1&redirect=true&ref_=oh_aui_detailpage_o00_s00) needs the following connections:
 
-![Push Button](https://marcominerva.blob.core.windows.net/photos/PushButton.jpg)
+![](https://marcominerva.blob.core.windows.net/photos/PushButton.png)
+
+| Module   | Breadboard |
+|----------|------------|
+| GND      | GND        |
+| +5V      | 3.3V       |
+| Signal   | GPIO       |
+
+First of all, connect three jumper wires (male to female) to the module:
+
+![](https://marcominerva.blob.core.windows.net/photos/PushButton_Connection.png)
+
+Then, connect the corresponding pins on the breadboard (in particular, note that the yellow wire (signal) is connected to the GPIO 27:
+
