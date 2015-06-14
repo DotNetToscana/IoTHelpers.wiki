@@ -31,4 +31,4 @@ Then, take the Multicolor LED:
 
 So, the connections to the module should be like the following:
 
-
+![](https://marcominerva.blob.core.windows.net/photos/MulticolorLed_Connection.png)
