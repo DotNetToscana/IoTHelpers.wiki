@@ -14,7 +14,7 @@ First of all, connect three jumper wires (male to female) to the module:
 
 ![](https://marcominerva.blob.core.windows.net/photos/PushButton_Connection.png)
 
-Then, connect the corresponding pins on the breadboard (in particular, note that the yellow wire (signal) is connected to the GPIO 27 of the Rapsberry Pi 2:
+Then, connect the corresponding pins on the breadboard. In particular, note that the yellow wire (signal) is connected to the GPIO 27 of the Rapsberry Pi 2:
 
 ![](https://marcominerva.blob.core.windows.net/photos/PushButton_Breadboard.png)
 
