@@ -61,7 +61,7 @@ For each of them, we need to specify the pins at which they are connected. So, l
 
 `led = new MulticolorLed(redPinNumber: 18, greenPinNumber: 23, bluePinNumber: 24);`
 
-`button = new PushButton(pinNumber: 27, type: ButtonType.PullDown);`
+`button = new PushButton(pinNumber: 27);`
 
 The library provides an high-level way to interact with modules. For example, to turn on the red pin of the **MulticolorLed**, we can simply use the following command:
 
