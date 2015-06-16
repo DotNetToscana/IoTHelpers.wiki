@@ -2,6 +2,7 @@ Currently, the **IoTHelpers** library supports the following modules:
 
 * Active Buzzer
 * Laser
+* Metal Touch Sensor
 * Multicolor Led
 * Obstacle Avoidance Sensor
 * Push Button
