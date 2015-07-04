@@ -28,3 +28,4 @@ In addition, the [[SwitchGpioModule|The SwitchGpioModule class]] class provides 
 ## I2C
 
 * TSL2561 Luminosity Sensor
+* ADXL345 Accelerometer
