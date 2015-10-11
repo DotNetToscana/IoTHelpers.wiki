@@ -1,1 +1,1 @@
-![Raspberry Pi 2 Pinout](https://marcominerva.blob.core.windows.net/photos/RP2_Pinout.png)
+![Raspberry Pi 2 Pinout](https://marcominerva.blob.core.windows.net/photos/RaspberryPi2_Pinout.png)
