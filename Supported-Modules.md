@@ -9,6 +9,7 @@ Currently, the **IoTHelpers** library supports the following modules:
 * Infrared Receiver
 * Infrared Transmitter
 * Knock Sensor
+* L298N Motor Driver
 * Laser
 * Mercury Switch
 * Metal Touch Sensor
