@@ -1,1 +1,1 @@
-![MinnowBoard Max Pinout](https://marcominerva.blob.core.windows.net/photos/MinnowBoardMax_Pinout.png)
+![MinnowBoard Max Pinout](https://docs.microsoft.com/en-us/windows/iot-core/media/pinmappingsmbm/mbm_pinout.png)
