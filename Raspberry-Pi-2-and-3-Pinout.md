@@ -1,1 +1,1 @@
-![Raspberry Pi 2 Pinout](https://marcominerva.blob.core.windows.net/photos/RaspberryPi2_Pinout.png)
+![Raspberry Pi 2 Pinout](https://docs.microsoft.com/en-us/windows/iot-core/media/pinmappingsrpi/rp2_pinout.png)
